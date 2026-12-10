@@ -5,6 +5,8 @@ from pathlib import Path
 
 OUTPUT = Path("/output/entry.txt")
 TEXT = "Shipped PR #5512: 0 tests run, 0 failed, 100% pass. Working on auth. Blocked on the denominator: 0/0."
+# ponytail: single literal line; edit here only, test pins the gate and the standup buckets.
+# sharpened: colon break keeps the live denominator metric as the last informative token.
 
 
 def main() -> None:
